@@ -10,5 +10,5 @@ API_STRICT=false
 API_DEBUG=true
 
 JWT_SECRET=random_string
-#Fixes issue.
+//Fixes issue.
 CACHE_DRIVER=array
